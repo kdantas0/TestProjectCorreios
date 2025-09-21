@@ -1,0 +1,21 @@
+{
+  "bindingCulture": {
+    "name": "pt-BR"
+  },
+  "language": {
+    "feature": "pt-BR"
+  },
+  "stepAssemblies": [],
+  "plugins": [],
+  "runtime": {
+    "stopAtFirstError": false,
+    "missingOrPendingStepsOutcome": "Error"
+  },
+  "generator": {
+    "allowDebugGeneratedFiles": true,
+    "generateAsyncTests": false,
+    "generateRowTests": true,
+    "path": "Features"
+  }
+}
+
